@@ -2,7 +2,7 @@
 
 Calculates if Order Book of an exchange is working properly in accordance with volume and calculates the direction of market with the help of volume.
 
-Purpose: DISE computes real-time order-book imbalance from Binance depth-100 snapshots and emits directional signals over TCP for downstream trading systems.
+1. Purpose: DISE computes real-time order-book imbalance from Binance depth-100 snapshots and emits directional signals over TCP for downstream trading systems.
 
 2. System Pipeline
 TimeChecker → DepthFetcher → DepthAnalyzer → Classifier → SocketServer → Consumers
